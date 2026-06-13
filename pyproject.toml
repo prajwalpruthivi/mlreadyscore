@@ -48,10 +48,10 @@ all = ["openpyxl>=3.0", "pyarrow>=10.0"]
 dev = ["pytest>=7.0", "ruff>=0.1.0", "mypy>=1.0"]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/mlreadyscore"
-Documentation = "https://github.com/yourusername/mlreadyscore#readme"
-Issues = "https://github.com/yourusername/mlreadyscore/issues"
-Changelog = "https://github.com/yourusername/mlreadyscore/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/kingprince35/mlreadyscore/"
+Documentation = "https://github.com/kingprince35/mlreadyscore/#readme"
+Issues = "https://github.com/kingprince35/mlreadyscore/issues"
+Changelog = "https://github.com/kingprince35/mlreadyscore/blob/main/CHANGELOG.md"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
